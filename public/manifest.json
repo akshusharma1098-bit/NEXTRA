@@ -1,0 +1,16 @@
+{
+  "name": "NEXTRA — Smarter Routes. A Better Kota.",
+  "short_name": "NEXTRA",
+  "description": "AI-powered smart public-bus prototype for Kota, Rajasthan.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF9EC",
+  "theme_color": "#0B1B2E",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

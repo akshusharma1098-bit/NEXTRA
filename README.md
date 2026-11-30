@@ -1,40 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# NEXTRA — Smarter Routes. A Better Kota.
 
-## Getting Started
+> **Predict. Avoid the Crowd. Move Smarter.**  
+> AI-powered smart public-bus prototype for Kota, Rajasthan.  
+> **Team:** Akshita Sharma, Prem Shankar, Prince Mehra — Department of CSI, University of Kota.
 
-First, run the development server:
+> **Prototype Notice:** All bus GPS movement, crowd forecasts, fares, and payments in this prototype are **Demo data / Simulated** locally in `/src/lib/data` and `/src/lib/api/predict.ts`. No backend is required; a clean prediction adapter is ready to plug into a FastAPI + scikit-learn server later.
+
+---
+
+## Install & Run Commands
 
 ```bash
+cd D:\NEXTRA\nextra
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+### Production Build Check
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+```bash
+npm run build
+npm start
+```
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deploy to Vercel / Netlify
 
-## Learn More
+- **Vercel:** Connect the GitHub repository (`akshusharma1098-bit/NEXTRA`), set Root Directory to the Next.js project folder, and click **Deploy** (`npm run build`).
+- **Netlify:** Already configured with `netlify.toml`.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+## 2-Minute Judge Demo Script
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+1. **0:00 – 0:20 | Home & Pitch Overview (`/`)**  
+   - Point out the Kota skyline hero, bilingual English / हिंदी toggle, and the **interactive 10-screen mobile prototype mockup** on the right.  
+   - Click **Start Demo** (or **Try Judge Demo**) to launch the guided tour.
+2. **0:20 – 0:50 | AI Route Finder (`/dashboard`)**  
+   - Show **Talwandi → Kota Junction**. Highlight the **Best Route** badge (22 min, 6.4 km, ₹20, Low Crowd 22%) and the **Explainable AI breakdown** (Time 40%, Crowd 30%, Traffic 20%, Transfers 10%) plus the Leaflet route preview.
+3. **0:50 – 1:15 | Crowd Prediction (`/predict`)**  
+   - Show Talwandi Morning forecast: **Now 22% → +15 min 31% → +30 min 47%**, with the recommendation *"Leave 15 minutes earlier to avoid crowd."* Mention `/src/lib/api/predict.ts` ready for FastAPI + scikit-learn.
+4. **1:15 – 1:35 | Live Kota Map (`/live`)**  
+   - Point out the 4 moving simulated buses (`EV-01`, `EV-07`, `EV-12`, `DL-04`), traffic-colored corridors, and click **Report Crowd / Traffic** to post a live report onto the map.
+5. **1:35 – 2:00 | Seat Picker, QR Ticket & Offline PWA (`/booking`, `/timetable`, `/admin`)**  
+   - Select seat `A12` on `EV-01`, complete the simulated UPI checkout, download the **QR Gate Pass PNG**, show **Available Offline** on `/timetable`, and briefly open `/admin` (demo passcode `nextra2026`).
